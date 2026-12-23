@@ -7,8 +7,7 @@
 <br/>
 
 <a href="https://github.com/nahyasyakiraa">
-<img src="https://img.shields.io/badge/GitHub-nahyasyakiraa-161B22?style=flat-square&logo=github&logoColor=white" />
-</a>
+<a href="https://github.com/nahyasyakiraa"><img src="https://img.shields.io/badge/GitHub-nahyasyakiraa-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/Location-Indonesia-1F6FEB?style=flat-square&logo=googlemaps&logoColor=white" />
 <img src="https://img.shields.io/badge/Focus-Software%20Development-1F6FEB?style=flat-square" />
 
@@ -21,10 +20,8 @@ I'm passionate about technology and enjoy building digital solutions through sof
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/nahyasyakiraketaren" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn" />
-<a href="https://instagram.com/nahyasyakiraa" target="_blank">
-<img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="Instagram" />
+<a href="https://linkedin.com/in/nahyasyakiraketaren" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn" /></a>&nbsp;
+<a href="https://instagram.com/nahyasyakiraa" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="Instagram" /></a>
 </p>
 
 <br clear="right"/>
@@ -39,6 +36,7 @@ I'm passionate about technology and enjoy building digital solutions through sof
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="48" alt="Git" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="48" alt="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="48" alt="Kotlin" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="48" alt="Linux" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="48" alt="MySQL" />
@@ -69,7 +67,7 @@ I'm passionate about technology and enjoy building digital solutions through sof
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahyasyakiraa/nahyasyakiraa/output/snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/nahyasyakiraa/nahyasyakiraa/output/snake.svg" alt="snake contribution" />
+  <img width="100%" src="https://raw.githubusercontent.com/nahyasyakiraa/nahyasyakiraa/output/snake.svg" alt="Animasi ular kontribusi" />
 </picture>
 
 </div>
@@ -98,8 +96,6 @@ I'm always open to learning, collaborating, and exploring new opportunities in t
 <img align="center" src="./kucing-ngoding2.svg" alt="Kucing ngoding gragas" width="280" />
 
 **Still debugging... please wait!** 💻
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2580D8,50:123B70,100:080D18&height=120&section=footer" />
 
