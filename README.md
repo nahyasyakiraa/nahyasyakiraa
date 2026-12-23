@@ -95,7 +95,7 @@ I'm always open to learning, collaborating, and exploring new opportunities in t
 
 ### 🐈‍⬛ My coding companion says...
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="250" alt="Animated cat typing on keyboard" />
+<img align="center" src="./kucing-ngoding2.svg" alt="Kucing ngoding gragas" width="280" />
 
 **Still debugging... please wait!** 💻
 
