@@ -17,27 +17,19 @@
 ### Hi! I'm Nahya Syakira👩🏻‍💻
 An Information Technology student at Universitas Sumatera Utara, Indonesia.
 
-I'm passionate about technology and enjoy building digital solutions through software development. My interests include web development, mobile applications, UI/UX design, and product development.
-
-I love exploring new technologies, solving problems, and turning ideas into meaningful projects.
-
-- 🎓 Information Technology Student at USU
-- 💻 Full-stack & Mobile Development Enthusiast
-- 📱 Exploring Android Application Development
-- 🎨 Interested in UI/UX & Product Development
-- 📊 Exploring Data Processing & Visualization
-- 🌱 Always learning and growing
-- 📫 How to reach me **nahyasyakiraketaren@gmail.com**
+I'm passionate about technology and enjoy building digital solutions through software development. My interests include **Web Development, Mobile Development, UI/UX Design, Data Processing & Visualization, and Product Development**.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/nahyasyakiraketaren" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn" />
-<a href="https://instagram.com/nahyasyakiraa" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="Instagram" />
+<a href="https://linkedin.com/in/nahyasyakiraketaren" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="LinkedIn" />
+<a href="https://instagram.com/nahyasyakiraa" target="_blank">
+<img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" alt="Instagram" />
 </p>
 
 <br clear="right"/>
 
-## 🖥️ TECH STACK & TOOLS
+## 🖥️ Tech Stack & Tools
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="48" alt="Android" />
@@ -73,24 +65,16 @@ I love exploring new technologies, solving problems, and turning ideas into mean
 </tr>
 </table>
 
-## 04. GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nahyasyakiraa&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nahyasyakiraa&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nahyasyakiraa&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nahyasyakiraa/nahyasyakiraa/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/nahyasyakiraa/nahyasyakiraa/output/snake.svg" alt="snake contribution" />
+</picture>
 
 </div>
 
 ---
-
-## 05. LET'S CONNECT
-
 <div align="center">
 
 I'm always open to learning, collaborating, and exploring new opportunities in technology.
@@ -107,8 +91,6 @@ I'm always open to learning, collaborating, and exploring new opportunities in t
 
 </div>
 
----
-
 <div align="center">
 
 ### 🐈‍⬛ My coding companion says...
@@ -117,14 +99,10 @@ I'm always open to learning, collaborating, and exploring new opportunities in t
 
 **Still debugging... please wait!** 💻
 
-<br/>
-
-<sub>Thanks for scrolling all the way down!</sub>
-
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2580D8,50:123B70,100:080D18&height=120&section=footer" />
 
-<sub>© 2026 Nahya Syakira · Made with 💙 and a little bit of cat energy.</sub>
+<sub>© 2026 nahyasyakiraa</sub>
 
 </div>
