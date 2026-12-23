@@ -2,7 +2,7 @@
 
 <img align="center" src="./kucing-ngoding.svg" alt="Kucing sedang ngoding" width="280" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Nahya+Syakira!;Welcome+to+my+GitHub!;Turning+ideas+into+digital+solutions.;Code.+Create.+Collaborate.+Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I%27m+Nahya+Syakira!;Welcome+to+my+GitHub!;Turning+ideas+into+digital+solutions.;Code.+Create.+Collaborate.+Repeat." alt="Typing animation" />
 
 <br/>
 
